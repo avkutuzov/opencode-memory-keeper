@@ -1,0 +1,34 @@
+{
+  "name": "opencode-memory-keeper",
+  "version": "1.0.0",
+  "description": "OpenCode plugin that enforces file-based memory discipline: keep work.md pointers updated, write checkpoints during multi-step research, record recurring gotchas.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "memory",
+    "checkpoints",
+    "agent",
+    "work.md"
+  ],
+  "license": "MIT",
+  "author": "Artem Kutuzov (https://github.com/avkutuzov)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/avkutuzov/opencode-memory-keeper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/avkutuzov/opencode-memory-keeper/issues"
+  },
+  "dependencies": {
+    "@opencode/plugin": "^2.4.3"
+  }
+}
